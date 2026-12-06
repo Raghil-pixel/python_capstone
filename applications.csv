@@ -1,0 +1,14 @@
+id,company,role,category,priority,deadline,status
+1,Amazon,HR,MNC,Medium,2026-10-02,Applied
+2,Flipkart,Accountant,Other,Low,2025-03-04,Rejected
+4,Google,Python Developer,MNC,High,2026-12-15,Applied
+5,Zomato,Backend Intern,Startup,High,2026-12-08,Interview
+6,TCS,Software Trainee,MNC,Medium,2026-12-20,Offer
+7,Infosys,Junior Developer,MNC,Medium,2026-12-22,Rejected
+8,Razorpay,Data Analyst Intern,Internship,High,2026-12-25,Pending
+9,Swiggy,Web Developer,Startup,Medium,2026-12-28,Applied
+10,Wipro,Support Engineer,MNC,Low,2026-12-30,Rejected
+11,Paytm,Python Intern,Internship,High,2027-01-05,Interview
+12,Freshworks,QA Trainee,Startup,Low,2027-01-08,Pending
+13,Cognizant,Programmer Analyst,MNC,Medium,2027-01-10,Offer
+14,Flipkart,SDE,Internship,High,2027-01-12,Applied
